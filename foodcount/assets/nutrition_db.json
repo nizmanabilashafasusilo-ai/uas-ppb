@@ -1,0 +1,66 @@
+[
+    {
+        "name": "Nasi Goreng",
+        "calories": 310,
+        "carbs": 40,
+        "protein": 8,
+        "fat": 12,
+        "category": "Nasi"
+    },
+    {
+        "name": "Ayam Goreng",
+        "calories": 260,
+        "carbs": 5,
+        "protein": 22,
+        "fat": 17,
+        "category": "Daging"
+    },
+    {
+        "name": "Bakso",
+        "calories": 220,
+        "carbs": 18,
+        "protein": 14,
+        "fat": 11,
+        "category": "Daging"
+    },
+    {
+        "name": "Sate Ayam",
+        "calories": 180,
+        "carbs": 4,
+        "protein": 20,
+        "fat": 9,
+        "category": "Daging"
+    },
+    {
+        "name": "Gado-Gado",
+        "calories": 350,
+        "carbs": 30,
+        "protein": 10,
+        "fat": 20,
+        "category": "Sayur"
+    },
+    {
+        "name": "Rendang",
+        "calories": 450,
+        "carbs": 8,
+        "protein": 25,
+        "fat": 35,
+        "category": "Daging"
+    },
+    {
+        "name": "Nasi Putih",
+        "calories": 130,
+        "carbs": 28,
+        "protein": 2.7,
+        "fat": 0.3,
+        "category": "Nasi"
+    },
+    {
+        "name": "Mie Goreng",
+        "calories": 360,
+        "carbs": 45,
+        "protein": 9,
+        "fat": 14,
+        "category": "Mie"
+    }
+]

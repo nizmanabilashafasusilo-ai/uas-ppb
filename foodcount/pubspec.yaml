@@ -1,0 +1,29 @@
+name: food_count
+description: Food Tracker + simple nutrition estimator
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  sqflite: ^2.2.8+4
+  path_provider: ^2.0.14
+  path: ^1.8.3
+  image_picker: ^1.0.2
+  fluttertoast: ^8.2.1
+  intl: ^0.18.1
+  fl_chart: 1.1.1
+  palette_generator: ^0.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/nutrition_db.json
